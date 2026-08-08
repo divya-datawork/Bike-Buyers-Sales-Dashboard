@@ -26,7 +26,7 @@ The dashboard helps answer questions such as:
 
 ---
 
-## 🛠️ Tools & Technologies
+## Tools & Technologies
 
 - **Microsoft Power BI**
 - **Power Query**
@@ -79,19 +79,19 @@ The dashboard displays the average income of customers, helping understand the i
 
 ##  Dashboard Preview
 
-![Bike Buyers Sales Dashboard](dashboard.png)
+![Bike Buyers Sales Dashboard](https://github.com/divya-datawork/Bike-Buyers-Sales-Dashboard/blob/main/dashboard-preview.png.png)
 
 ---
 
 ## Project Files
 
 ```text
-Bike-Buyers-Sales-Dashboard/
+ike-Buyers-Sales-Dashboard/
 │
-├── 📄 README.md
-├── 📊 Bike_Buyers_Sales_Dashboard.pbix
-├── 📁 dataset/
+├──  README.md
+├── Bike_Buyers_Sales_Dashboard.pbix
+├──  dataset/
 │   └── bike_buyers_dataset.xlsx
 │
-└── 📁 screenshots/
+└──  screenshots/
     └── dashboard.png
